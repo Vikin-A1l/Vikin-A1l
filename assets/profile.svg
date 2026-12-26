@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188" role="img" aria-labelledby="title desc">
+  <title id="title">Vikin-A1l</title>
+  <desc id="desc">AI agent systems and infrastructure. Python, TypeScript, Go and Rust.</desc>
+  <style>
+    @media (max-width: 590px) {
+      .name { font-size: 76px; transform: translate(0, 12px); }
+      .role { font-size: 39px; transform: translate(0, 43px); }
+      .routes { transform: translate(564px, -3px) scale(0.94, 0.61); }
+      .languages { display: none; }
+    }
+  </style>
+  <defs>
+    <clipPath id="bounds"><rect width="880" height="188" rx="16"/></clipPath>
+    <linearGradient id="background" x2="1" y2="0.25"><stop stop-color="#0C1926"/><stop offset="1" stop-color="#102F3C"/></linearGradient>
+  </defs>
+  <rect width="880" height="188" rx="16" fill="url(#background)"/>
+  <g clip-path="url(#bounds)"><g class="routes" transform="translate(545 0)">
+  <g fill="none" stroke-linecap="round" stroke-width="2.75">
+    <path d="M0 94H89 C136 94 123 35 168 35H348M0 94H348M0 94H89 C136 94 123 153 168 153H348" stroke="#3B737F"/>
+    <path d="M-5 35H40C88 35 81 94 122 94H197C240 94 234 35 280 35H348" stroke="#61E0C4"/>
+    <path d="M-5 153H40C88 153 81 94 122 94H197C240 94 234 153 280 153H348" stroke="#87B8FF"/>
+    <path d="M168 35H196C242 35 229 94 280 94H348" stroke="#467989"/>
+    <path d="M168 153H196C242 153 229 94 280 94H348" stroke="#467989"/>
+    <path d="M122 94H197" stroke="#F1FAFC"/>
+    <g fill="#102431">
+      <circle cx="40" cy="35" r="7" stroke="#61E0C4"/>
+      <circle cx="40" cy="153" r="7" stroke="#87B8FF"/>
+      <circle cx="168" cy="35" r="5" stroke="#467989"/>
+      <circle cx="168" cy="153" r="5" stroke="#467989"/>
+      <circle cx="280" cy="35" r="7" stroke="#61E0C4"/>
+      <circle cx="280" cy="153" r="7" stroke="#87B8FF"/>
+      <circle cx="280" cy="94" r="5" stroke="#467989"/>
+    </g>
+    <circle cx="122" cy="94" r="7" fill="#F1FAFC"/>
+    <circle cx="197" cy="94" r="7" fill="#F1FAFC"/>
+    <path d="M155 88L161 94L155 100" stroke="#F1FAFC"/>
+  </g>
+  </g></g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text class="name" x="36" y="73" font-size="56" font-weight="700" letter-spacing="-1.4" fill="#F6FAFF">Vikin-A1l</text>
+    <text class="role" x="39" y="107" font-size="25" font-weight="500" fill="#B0E9DE">AI agent systems &amp; infrastructure</text>
+    <g class="languages">
+    <g transform="translate(38 128)"><rect width="95" height="31" rx="7" fill="#1A3242" stroke="#305060"/><circle cx="15" cy="15.5" r="4" fill="#8DBBFB"/><text x="27" y="21" font-size="16" font-weight="500" fill="#F3F7FA">Python</text></g>
+  <g transform="translate(141 128)"><rect width="124" height="31" rx="7" fill="#1A3242" stroke="#305060"/><circle cx="15" cy="15.5" r="4" fill="#72D8C2"/><text x="27" y="21" font-size="16" font-weight="500" fill="#F3F7FA">TypeScript</text></g>
+  <g transform="translate(273 128)"><rect width="59" height="31" rx="7" fill="#1A3242" stroke="#305060"/><circle cx="15" cy="15.5" r="4" fill="#A9C1FF"/><text x="27" y="21" font-size="16" font-weight="500" fill="#F3F7FA">Go</text></g>
+  <g transform="translate(340 128)"><rect width="74" height="31" rx="7" fill="#1A3242" stroke="#305060"/><circle cx="15" cy="15.5" r="4" fill="#FFBD8B"/><text x="27" y="21" font-size="16" font-weight="500" fill="#F3F7FA">Rust</text></g>
+    </g>
+  </g>
+</svg>
