@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188" role="img" aria-labelledby="title desc">
   <title id="title">Vikin-A1l</title>
-  <desc id="desc">AI agent systems and infrastructure. Python, TypeScript, Go and Rust.</desc>
+  <desc id="desc">LLM routing and agent infrastructure. Python, TypeScript, Go and Rust.</desc>
   <style>
     @media (max-width: 590px) {
       .name { font-size: 76px; transform: translate(0, 12px); }
@@ -38,7 +38,7 @@
   </g></g>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <text class="name" x="36" y="73" font-size="56" font-weight="700" letter-spacing="-1.4" fill="#F6FAFF">Vikin-A1l</text>
-    <text class="role" x="39" y="107" font-size="25" font-weight="500" fill="#B0E9DE">AI agent systems &amp; infrastructure</text>
+    <text class="role" x="39" y="107" font-size="25" font-weight="500" fill="#B0E9DE">LLM routing &amp; agent infrastructure</text>
     <g class="languages">
     <g transform="translate(38 128)"><rect width="95" height="31" rx="7" fill="#1A3242" stroke="#305060"/><circle cx="15" cy="15.5" r="4" fill="#8DBBFB"/><text x="27" y="21" font-size="16" font-weight="500" fill="#F3F7FA">Python</text></g>
   <g transform="translate(141 128)"><rect width="124" height="31" rx="7" fill="#1A3242" stroke="#305060"/><circle cx="15" cy="15.5" r="4" fill="#72D8C2"/><text x="27" y="21" font-size="16" font-weight="500" fill="#F3F7FA">TypeScript</text></g>
